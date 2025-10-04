@@ -1,0 +1,260 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow-x: hidden;
+    font-family: Arial, sans-serif;
+}
+
+.menu {
+    padding: 1.5em;
+    background-color: #885255;
+    display: flex;
+    align-items: center;
+}
+
+.icon {
+    width: 4.5em;
+    margin-right: 25em;
+}
+
+.navigation {
+    text-align: center;
+    margin-left: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+    font-size: 1.7em;
+    font-family: 'Dancing Script', cursive;
+}
+
+.home,
+.profissional,
+.tratamentos {
+    margin-right: 3em;
+    text-decoration: none;
+    color: white;
+}
+
+/* Menu Center Section */
+.menu-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    gap: 2em;
+}
+
+/* Menu Social Icons Section */
+.menu-social {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    padding-right: 1em;
+    gap: 0.5em;
+}
+
+.menu-social a {
+    text-decoration: none;
+    width: 2.5em;
+    height: 2.5em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: transparent;
+    border: 2px solid white;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    padding: 0;
+}
+
+.menu-social a i {
+    font-size: 1.2em;
+    color: white;
+    opacity: 0.8;
+}
+
+.menu-social a:hover {
+    background-color: white;
+    border-color: #885255;
+}
+
+.menu-social a:hover i {
+    color: #885255;
+    opacity: 1;
+}
+
+/* Conteúdo Principal - PÁGINA PROFISSIONAL */
+.mainIdeaHome {
+    display: flex;
+    align-items: stretch;
+    justify-content: flex-start;
+    padding: 0;
+    margin: 0;
+    min-height: calc(100vh - 140px); /* Altura total menos header e footer */
+}
+
+.mainImage {
+    flex: 0 0 50%;
+    display: flex;
+}
+
+.mainImage img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.mainText {
+    flex: 1;
+    padding: 4em 3em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.mainText h1 {
+    font-size: 2.8em;
+    color: #885255;
+    margin-bottom: 0.5em;
+    line-height: 1.2;
+    font-weight: bold;
+}
+
+.quem-sou-text {
+    font-size: 1.3em;
+    line-height: 1.6;
+    color: #555;
+    margin-bottom: 2em;
+    text-align: left;
+}
+
+.formacao-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.formacao-item {
+    font-size: 1.2em;
+    line-height: 1.5;
+    color: #555;
+    text-align: left;
+    padding: 0.8em 1em;
+    background-color: #f8f8f8;
+    border-radius: 8px;
+    border-left: 4px solid #885255;
+}
+
+.assinatura {
+    font-size: 1.4em;
+    font-weight: bold;
+    color: #885255;
+    margin-top: 2em;
+    text-align: right;
+    font-style: italic;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .menu {
+        flex-direction: column;
+        padding: 1em;
+    }
+    
+    .icon {
+        margin-right: 0;
+        margin-bottom: 1em;
+    }
+    
+    .menu-center {
+        justify-content: center;
+        gap: 1em;
+        flex-direction: column;
+    }
+    
+    .navigation {
+        font-size: 1.2em;
+    }
+    
+    .menu-social {
+        margin-left: 0;
+        justify-content: center;
+        padding-right: 0;
+        margin-top: 1em;
+    }
+    
+    .home, .profissional, .tratamentos {
+        margin-right: 1em;
+    }
+
+    .menu-social a {
+        width: 2em;
+        height: 2em;
+    }
+
+    .menu-social a i {
+        font-size: 1em;
+    }
+
+    /* Responsividade para o conteúdo principal */
+    .mainIdeaHome {
+        flex-direction: column;
+        min-height: auto;
+    }
+
+    .mainImage {
+        flex: none;
+        height: 50vh;
+        order: 1;
+    }
+
+    .mainText {
+        padding: 2em 1.5em;
+        order: 2;
+        text-align: center;
+    }
+
+    .mainText h1 {
+        font-size: 2.2em;
+    }
+
+    .quem-sou-text {
+        font-size: 1.1em;
+        text-align: center;
+    }
+
+    .formacao-item {
+        font-size: 1.1em;
+        text-align: center;
+    }
+
+    .assinatura {
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .mainText {
+        padding: 1.5em 1em;
+    }
+    
+    .mainText h1 {
+        font-size: 1.8em;
+    }
+    
+    .quem-sou-text {
+        font-size: 1em;
+    }
+    
+    .formacao-item {
+        font-size: 1em;
+    }
+
+    .mainImage {
+        height: 40vh;
+    }
+}

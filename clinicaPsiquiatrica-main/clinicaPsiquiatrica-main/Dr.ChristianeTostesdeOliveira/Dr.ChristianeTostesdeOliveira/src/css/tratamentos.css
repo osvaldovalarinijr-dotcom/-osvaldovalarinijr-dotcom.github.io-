@@ -1,0 +1,626 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow-x: hidden;
+    font-family: Arial, sans-serif;
+}
+
+.menu {
+    padding: 1.5em;
+    background-color: #885255;
+    display: flex;
+    align-items: center;
+}
+
+.icon {
+    width: 4.5em;
+    margin-right: 25em;
+}
+
+.navigation {
+    text-align: right;
+    margin-left: auto;
+    margin-top: 0.7em;
+    margin-bottom: 0.7em;
+    font-size: 1.7em;
+    font-family: 'Dancing Script', cursive;
+}
+
+.home,
+.profissional,
+.tratamentos {
+    margin-right: 3em;
+    text-decoration: none;
+    color: white;
+}
+
+/* Menu Center Section */
+.menu-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    gap: 2em;
+}
+
+.navigation {
+    text-align: center;
+    margin-left: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+    font-size: 1.7em;
+    font-family: 'Dancing Script', cursive;
+}
+
+/* Menu Social Icons Section */
+.menu-social {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    padding-right: 1em;
+    gap: 0.5em;
+}
+
+.menu-social a {
+    text-decoration: none;
+    width: 2.5em;
+    height: 2.5em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: transparent;
+    border: 2px solid white;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    padding: 0;
+}
+
+.menu-social a i {
+    font-size: 1.2em;
+    color: white;
+    opacity: 0.8;
+}
+
+.menu-social a:hover {
+    background-color: white;
+    border-color: #885255;
+}
+
+.menu-social a:hover i {
+    color: #885255;
+    opacity: 1;
+}
+
+/* Conteúdo Principal - PÁGINA DE TRATAMENTOS SIMPLIFICADA */
+.mainIdeaHome {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 3em 2em;
+    margin: 0 auto;
+    max-width: 1200px;
+    min-height: 70vh;
+}
+
+.mainText {
+    width: 100%;
+    text-align: center;
+}
+
+.mainText h1 {
+    font-size: 3em;
+    color: #885255;
+    margin-bottom: 2em;
+    line-height: 1.2;
+    font-weight: bold;
+}
+
+.tratamentos-lista {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3em;
+    width: 100%;
+}
+
+.tratamentos-coluna {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.tratamento-item {
+    font-size: 1.3em;
+    line-height: 1.6;
+    color: #555;
+    text-align: left;
+    padding: 0.5em 0;
+    border-bottom: 1px solid #eee;
+}
+
+.tratamento-item:last-child {
+    border-bottom: none;
+}
+
+/* Faixa Horizontal de Informações - APENAS A FAIXA, SEM CONTEÚDO */
+.info-bar {
+    background-color: #885255;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5em 2em;
+    width: 100%;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    min-height: 60px;
+}
+
+/* Esconde todo o conteúdo da faixa */
+.bar-left,
+.bar-center,
+.bar-right {
+    display: none;
+}
+
+/* Nova Seção - Imagem abaixo da faixa horizontal */
+.section-image {
+    width: 100%;
+    padding: 2em 0;
+    background-color: #f8f8f8;
+}
+
+.section-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Nova Seção - Conteúdo de Boas-vindas */
+.welcome-section {
+    display: flex;
+    align-items: stretch;
+    justify-content: flex-start;
+    padding: 0;
+    margin: 0;
+    background-color: #fff;
+    min-height: 60vh;
+}
+
+.welcome-image {
+    flex: 0 0 50%;
+    display: flex;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.welcome-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.welcome-content {
+    flex: 1;
+    padding: 4em 3em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.welcome-title {
+    font-size: 2.5em;
+    color: #885255;
+    margin-bottom: 1em;
+    font-weight: bold;
+    text-align: left;
+}
+
+.welcome-text {
+    font-size: 1.3em;
+    line-height: 1.6;
+    color: #555;
+    margin-bottom: 1.5em;
+    text-align: left;
+}
+
+.welcome-highlight {
+    font-size: 1.4em;
+    font-weight: bold;
+    color: #885255;
+    font-style: italic;
+    text-align: left;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .menu {
+        flex-direction: column;
+        padding: 1em;
+    }
+    
+    .icon {
+        margin-right: 0;
+        margin-bottom: 1em;
+    }
+    
+    .menu-center {
+        justify-content: center;
+        gap: 1em;
+        flex-direction: column;
+    }
+    
+    .navigation {
+        font-size: 1.2em;
+    }
+    
+    .menu-social {
+        margin-left: 0;
+        justify-content: center;
+        padding-right: 0;
+        margin-top: 1em;
+    }
+    
+    .home, .profissional, .tratamentos {
+        margin-right: 1em;
+    }
+
+    .menu-social a {
+        width: 2em;
+        height: 2em;
+    }
+
+    .menu-social a i {
+        font-size: 1em;
+    }
+
+    /* Responsividade para o conteúdo principal - TRATAMENTOS */
+    .mainIdeaHome {
+        padding: 2em 1em;
+    }
+
+    .mainText h1 {
+        font-size: 2.5em;
+        margin-bottom: 1.5em;
+    }
+
+    .tratamentos-lista {
+        grid-template-columns: 1fr;
+        gap: 2em;
+    }
+
+    .tratamento-item {
+        font-size: 1.2em;
+        text-align: center;
+    }
+
+    /* Responsividade para a faixa horizontal */
+    .info-bar {
+        padding: 1em;
+        min-height: 50px;
+    }
+
+    /* Responsividade para a nova seção de boas-vindas */
+    .welcome-section {
+        flex-direction: column;
+        min-height: auto;
+    }
+
+    .welcome-image {
+        flex: none;
+        height: 40vh;
+        order: 1;
+    }
+
+    .welcome-content {
+        padding: 2em 1.5em;
+        order: 2;
+        text-align: center;
+    }
+
+    .welcome-title {
+        font-size: 2em;
+        text-align: center;
+    }
+
+    .welcome-text,
+    .welcome-highlight {
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .info-bar {
+        padding: 0.8em;
+        min-height: 40px;
+    }
+    
+    .mainIdeaHome {
+        padding: 1.5em 1em;
+    }
+    
+    .mainText h1 {
+        font-size: 2em;
+        margin-bottom: 1em;
+    }
+    
+    .tratamento-item {
+        font-size: 1.1em;
+    }
+
+    .welcome-content {
+        padding: 1.5em 1em;
+    }
+    
+    .welcome-title {
+        font-size: 1.8em;
+    }
+    
+    .welcome-text {
+        font-size: 1.1em;
+    }
+    
+    .welcome-highlight {
+        font-size: 1.2em;
+    }
+
+    .welcome-image {
+        height: 35vh;
+    }
+}
+
+/* Seção Cetamina */
+.cetamina-section {
+    padding: 4em 2em;
+    background-color: #fff;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.cetamina-title {
+    font-size: 2.5em;
+    color: #885255;
+    margin-bottom: 1.5em;
+    font-weight: bold;
+    text-align: center;
+}
+
+.cetamina-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2em;
+}
+
+.cetamina-image {
+    flex: 0 0 45%;
+    display: flex;
+}
+
+.cetamina-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.cetamina-text {
+    flex: 1;
+    font-size: 1.8em;
+    line-height: 1.5;
+    color: #555;
+    text-align: left;
+    font-weight: 500;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .cetamina-section {
+        padding: 2em 1em;
+    }
+
+    .cetamina-title {
+        font-size: 2em;
+        margin-bottom: 1em;
+    }
+
+    .cetamina-content {
+        flex-direction: column;
+        gap: 1.5em;
+    }
+
+    .cetamina-image {
+        flex: none;
+        width: 100%;
+    }
+
+    .cetamina-text {
+        font-size: 1.4em;
+        text-align: center;
+        padding: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .cetamina-section {
+        padding: 1.5em 1em;
+    }
+    
+    .cetamina-title {
+        font-size: 1.8em;
+    }
+    
+    .cetamina-text {
+        font-size: 1.2em;
+    }
+}
+
+/* Seção EMT */
+.emt-section {
+    padding: 4em 2em;
+    background-color: #fff;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.emt-title {
+    font-size: 2.5em;
+    color: #885255;
+    margin-bottom: 1em;
+    font-weight: bold;
+    text-align: center;
+}
+
+.emt-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 2em;
+}
+
+.emt-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    padding-right: 0.5em;
+}
+
+.emt-left-item {
+    font-size: 1.4em;
+    line-height: 1.5;
+    color: #555;
+    text-align: left;
+    padding: 0.5em 0;
+    border-bottom: 1px solid #eee;
+}
+
+.emt-left-item:last-child {
+    border-bottom: none;
+}
+
+.emt-center {
+    flex: 0 0 60%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.emt-center img {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    display: block;
+}
+
+.emt-right {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    padding-left: 0.5em;
+}
+
+.emt-right-item {
+    font-size: 1.4em;
+    line-height: 1.5;
+    color: #555;
+    text-align: left;
+    padding: 0.5em 0;
+    border-bottom: 1px solid #eee;
+}
+
+.emt-right-item:last-child {
+    border-bottom: none;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .emt-section {
+        padding: 2em 1em;
+        max-width: 100%;
+    }
+
+    .emt-title {
+        font-size: 2em;
+        margin-bottom: 0.5em;
+    }
+
+    .emt-content {
+        flex-direction: column;
+        gap: 1.5em;
+        margin-top: 1em;
+    }
+
+    .emt-left,
+    .emt-center,
+    .emt-right {
+        flex: none;
+        width: 100%;
+        text-align: center;
+        padding: 0;
+    }
+
+    .emt-left-item,
+    .emt-right-item {
+        font-size: 1.2em;
+        text-align: center;
+    }
+
+    .emt-center img {
+        max-width: 500px;
+    }
+}
+
+@media (max-width: 480px) {
+    .emt-section {
+        padding: 1.5em 1em;
+    }
+    
+    .emt-title {
+        font-size: 1.8em;
+    }
+    
+    .emt-left-item,
+    .emt-right-item {
+        font-size: 1.1em;
+    }
+
+    .emt-center img {
+        max-width: 350px;
+    }
+}
+
+/* Faixa Horizontal Decorada */
+.info-bar {
+    background: linear-gradient(135deg, #885255 0%, #a36a6e 100%);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2em 2em;
+    width: 100%;
+    box-shadow: 0 4px 20px rgba(136, 82, 85, 0.3);
+    position: relative;
+    overflow: hidden;
+    min-height: 80px;
+}
+
+/* Padrão decorativo sutil */
+.info-bar::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: 
+        radial-gradient(circle at 20% 80%, rgba(255,255,255,0.1) 2px, transparent 2px),
+        radial-gradient(circle at 80% 20%, rgba(255,255,255,0.1) 2px, transparent 2px);
+    background-size: 50px 50px;
+    background-position: 0 0, 25px 25px;
+}
+

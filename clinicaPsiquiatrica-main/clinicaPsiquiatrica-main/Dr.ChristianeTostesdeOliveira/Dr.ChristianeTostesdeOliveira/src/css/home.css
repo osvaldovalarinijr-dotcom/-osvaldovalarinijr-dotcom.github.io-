@@ -1,0 +1,520 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow-x: hidden;
+    font-family: Arial, sans-serif;
+}
+
+.menu {
+    padding: 1.5em;
+    background-color: #885255;
+    display: flex;
+    align-items: center;
+}
+
+.icon {
+    width: 4.5em;
+    margin-right: 25em;
+}
+
+.navigation {
+    text-align: right;
+    margin-left: auto;
+    margin-top: 0.7em;
+    margin-bottom: 0.7em;
+    font-size: 1.7em;
+    font-family: 'Dancing Script', cursive;
+}
+
+.home,
+.profissional,
+.tratamentos {
+    margin-right: 3em;
+    text-decoration: none;
+    color: white;
+}
+
+/* Menu Center Section */
+.menu-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    gap: 2em;
+}
+
+.navigation {
+    text-align: center;
+    margin-left: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+    font-size: 1.7em;
+    font-family: 'Dancing Script', cursive;
+}
+
+/* Menu Social Icons Section */
+.menu-social {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    padding-right: 1em;
+    gap: 0.5em;
+}
+
+.menu-social a {
+    text-decoration: none;
+    width: 2.5em;
+    height: 2.5em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: transparent;
+    border: 2px solid white;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    padding: 0;
+}
+
+.menu-social a i {
+    font-size: 1.2em;
+    color: white;
+    opacity: 0.8;
+}
+
+.menu-social a:hover {
+    background-color: white;
+    border-color: #885255;
+}
+
+.menu-social a:hover i {
+    color: #885255;
+    opacity: 1;
+}
+
+/* Estilo específico para o ícone WhatsApp no menu-social */
+.menu-social a.whatsapp i {
+    color: #25D366; /* verde WhatsApp */
+    opacity: 0.8;
+    transition: color 0.3s ease, opacity 0.3s ease;
+}
+
+.menu-social a.whatsapp:hover {
+    background-color: #25D366;
+    border-color: #25D366;
+}
+
+.menu-social a.whatsapp:hover i {
+    color: white;
+    opacity: 1;
+}
+
+/* Conteúdo Principal - MODIFICADO PARA FOTO GRANDE */
+.mainIdeaHome {
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+    padding: 0;
+    margin: 0;
+    gap: 0;
+    min-height: 70vh;
+}
+
+.mainText {
+    flex: 1;
+    max-width: 600px;
+    padding: 4em 2em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.mainText h1 {
+    font-size: 2.8em;
+    color: #885255;
+    margin-bottom: 0.5em;
+    line-height: 1.2;
+}
+
+.mainText h2 {
+    font-size: 1.8em;
+    color: #333;
+    margin-bottom: 1em;
+    font-weight: 500;
+}
+
+.mainText p {
+    font-size: 1.3em;
+    line-height: 1.6;
+    color: #555;
+    margin-bottom: 1.5em;
+}
+
+.assinatura {
+    font-size: 1.4em;
+    font-weight: bold;
+    color: #885255;
+    margin-top: 2em;
+    text-align: right;
+    font-style: italic;
+}
+
+.mainImage {
+    flex: 1;
+    display: flex;
+}
+
+.mainImage img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Faixa Horizontal de Informações */
+.info-bar {
+    background-color: #885255;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5em 2em;
+    width: 100%;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.bar-left {
+    flex: 1;
+    text-align: left;
+    font-size: 1.1em;
+    font-weight: 500;
+}
+
+.bar-center {
+    flex: 1;
+    text-align: center;
+}
+
+.bar-center h3 {
+    font-size: 1.3em;
+    font-weight: 600;
+    margin: 0;
+    font-family: 'Dancing Script', cursive;
+}
+
+.bar-right {
+    flex: 1;
+    text-align: right;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 1em;
+}
+
+.bar-right p {
+    font-size: 1.1em;
+    font-weight: 500;
+    margin: 0;
+}
+
+.click-image {
+    width: 30px;
+    height: 30px;
+    transition: transform 0.3s ease;
+}
+
+.click-image:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+/* Nova Seção - Imagem abaixo da faixa horizontal */
+.section-image {
+    width: 100%;
+    padding: 2em 0;
+    background-color: #f8f8f8;
+}
+
+.section-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Nova Seção - Conteúdo de Boas-vindas MODIFICADA */
+.welcome-section {
+    display: flex;
+    align-items: stretch;
+    justify-content: flex-start;
+    padding: 0;
+    margin: 0;
+    background-color: #fff;
+    min-height: 60vh;
+}
+
+.welcome-image {
+    flex: 0 0 50%;
+    display: flex;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.welcome-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.welcome-content {
+    flex: 1;
+    padding: 4em 3em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.welcome-title {
+    font-size: 2.5em;
+    color: #885255;
+    margin-bottom: 1em;
+    font-weight: bold;
+    text-align: left;
+}
+
+.welcome-text {
+    font-size: 1.3em;
+    line-height: 1.6;
+    color: #555;
+    margin-bottom: 1.5em;
+    text-align: left;
+}
+
+.welcome-highlight {
+    font-size: 1.4em;
+    font-weight: bold;
+    color: #885255;
+    font-style: italic;
+    text-align: left;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .menu {
+        flex-direction: column;
+        padding: 1em;
+    }
+    
+    .icon {
+        margin-right: 0;
+        margin-bottom: 1em;
+    }
+    
+    .menu-center {
+        justify-content: center;
+        gap: 1em;
+        flex-direction: column;
+    }
+    
+    .navigation {
+        font-size: 1.2em;
+    }
+    
+    .menu-social {
+        margin-left: 0;
+        justify-content: center;
+        padding-right: 0;
+        margin-top: 1em;
+    }
+    
+    .home, .profissional, .tratamentos {
+        margin-right: 1em;
+    }
+
+    .menu-social a {
+        width: 2em;
+        height: 2em;
+    }
+
+    .menu-social a i {
+        font-size: 1em;
+    }
+
+    /* Responsividade para o conteúdo principal */
+    .mainIdeaHome {
+        flex-direction: column;
+        padding: 0;
+        text-align: center;
+        min-height: auto;
+    }
+
+    .mainText {
+        padding: 2em 1em;
+        max-width: 100%;
+        order: 2;
+    }
+
+    .mainText h1 {
+        font-size: 2.2em;
+    }
+
+    .mainText h2 {
+        font-size: 1.5em;
+    }
+
+    .mainText p {
+        font-size: 1.1em;
+    }
+
+    .assinatura {
+        text-align: center;
+    }
+
+    .mainImage {
+        order: 1;
+        height: 50vh;
+    }
+
+    .mainImage img {
+        height: 100%;
+        object-fit: cover;
+    }
+
+    /* Responsividade para a faixa horizontal */
+    .info-bar {
+        flex-direction: column;
+        gap: 1.5em;
+        padding: 1.5em 1em;
+        text-align: center;
+    }
+    
+    .bar-left,
+    .bar-center,
+    .bar-right {
+        flex: none;
+        text-align: center;
+        width: 100%;
+    }
+    
+    .bar-right {
+        justify-content: center;
+    }
+    
+    .bar-center h3 {
+        font-size: 1.5em;
+    }
+    
+    .bar-left p,
+    .bar-right p {
+        font-size: 1.2em;
+    }
+
+    /* Responsividade para a nova seção de boas-vindas */
+    .welcome-section {
+        flex-direction: column;
+        min-height: auto;
+    }
+
+    .welcome-image {
+        flex: none;
+        height: 40vh;
+        order: 1;
+    }
+
+    .welcome-content {
+        padding: 2em 1.5em;
+        order: 2;
+        text-align: center;
+    }
+
+    .welcome-title {
+        font-size: 2em;
+        text-align: center;
+    }
+
+    .welcome-text,
+    .welcome-highlight {
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .info-bar {
+        padding: 1em 0.5em;
+        gap: 1em;
+    }
+    
+    .bar-center h3 {
+        font-size: 1.3em;
+    }
+    
+    .bar-left p,
+    .bar-right p {
+        font-size: 1em;
+    }
+    
+    .click-image {
+        width: 25px;
+        height: 25px;
+    }
+    
+    .mainText {
+        padding: 1.5em 1em;
+    }
+    
+    .mainText h1 {
+        font-size: 1.8em;
+    }
+    
+    .mainText h2 {
+        font-size: 1.3em;
+    }
+    
+    .mainText p {
+        font-size: 1em;
+    }
+
+    .welcome-content {
+        padding: 1.5em 1em;
+    }
+    
+    .welcome-title {
+        font-size: 1.8em;
+    }
+    
+    .welcome-text {
+        font-size: 1.1em;
+    }
+    
+    .welcome-highlight {
+        font-size: 1.2em;
+    }
+
+    .welcome-image {
+        height: 35vh;
+    }
+}
+
+.menu-social a.whatsapp i {
+    color: white;
+    opacity: 0.8;
+    transition: color 0.3s ease, opacity 0.3s ease;
+}
+
+.menu-social a.whatsapp {
+    border-color: white;
+    transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+.menu-social a.whatsapp:hover {
+    background-color: white;
+    border-color: #885255;
+}
+
+.menu-social a.whatsapp:hover i {
+    color: #885255;
+    opacity: 1;
+}
